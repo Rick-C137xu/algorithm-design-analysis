@@ -1,0 +1,17 @@
+# executable
+*.exe
+
+# vscode
+.vscode/
+
+# python cache
+__pycache__/
+*.pyc
+
+# temporary files
+*.tmp
+*.log
+
+# system files
+.DS_Store
+Thumbs.db
